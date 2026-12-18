@@ -27,7 +27,9 @@ A narrated walkthrough of [t5m](https://tapetum.dev): run `t5m up`, pick and dow
 - The same globe turning in the corner behind the recording, hidden while the view is zoomed in.
 - Narration with boxed highlight captions, and a blur that follows a private line as the terminal scrolls.
 
-**Watch:** [t5m-terminal.mp4](https://github.com/screenforgestudio/screenforge-examples/releases/download/t5m-terminal/t5m-terminal.mp4). The project isn't included, because its raw recording holds private details.
+**Open it in ScreenForge:** download [t5m-terminal.zip](https://github.com/screenforgestudio/screenforge-examples/releases/download/t5m-terminal/t5m-terminal.zip), unzip it, and double-click `t5m terminal.screenforge`. The name and email are blurred into the recording, and footage the edit doesn't use is blacked out.
+
+**Watch:** [t5m-terminal.mp4](https://github.com/screenforgestudio/screenforge-examples/releases/download/t5m-terminal/t5m-terminal.mp4).
 
 ### Credits
 
