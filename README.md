@@ -18,3 +18,18 @@ The image look and the new overlay options come in the next ScreenForge release.
 
 - Statue: Aristotle, Palazzo Altemps (Inv. 8575), public domain, via Wikimedia Commons.
 - Pixel lettering drawn from Departure Mono (SIL Open Font License).
+
+## t5m terminal
+
+A narrated walkthrough of [t5m](https://tapetum.dev): run `t5m up`, pick and download a model, enable it in docent and get a sourced answer from your own A100.
+
+- Opening and closing slides with a spinning dotted globe, rendered frame by frame and placed as video overlays.
+- The same globe turning in the corner behind the recording, hidden while the view is zoomed in.
+- Narration with boxed highlight captions, and a blur that follows a private line as the terminal scrolls.
+
+**Watch:** [t5m-terminal.mp4](https://github.com/screenforgestudio/screenforge-examples/releases/download/t5m-terminal/t5m-terminal.mp4). The project isn't included, because its raw recording holds private details.
+
+### Credits
+
+- Music: "Minimal Tech" by Sevennotes (https://www.jamendo.com/track/1905209), licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).
+- Globe land data: Natural Earth 1:110m via world-atlas (ISC).
