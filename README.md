@@ -35,3 +35,21 @@ A narrated walkthrough of [t5m](https://tapetum.dev): run `t5m up`, pick and dow
 
 - Music: "Minimal Tech" by Sevennotes (https://www.jamendo.com/track/1905209), licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).
 - Globe land data: Natural Earth 1:110m via world-atlas (ISC).
+
+## Rust in 2027
+
+A 50 second vertical explainer made with Claude and ScreenForge, with no recording: four reasons to learn Rust, with every graphic timed to the narration.
+
+- Claude wrote the script and drew the cards, code windows, bars and chapter tabs as SVG overlays.
+- Titles, overlays and highlight captions that follow the narration (Eric voice), over a dotted background.
+- Each scene's parts are separate clips: move, retime or delete them one by one.
+
+**Open it in ScreenForge:** download [rust-in-2027.zip](https://github.com/screenforgestudio/screenforge-examples/releases/download/rust-in-2027/rust-in-2027.zip), unzip it, and open `Rust in 2027.screenforge`.
+
+**Watch:** [rust-in-2027.mp4](https://github.com/screenforgestudio/screenforge-examples/releases/download/rust-in-2027/rust-in-2027.mp4).
+
+### Credits
+
+- Format inspired by [a YouTube Short by AgenticWorld11](https://www.youtube.com/shorts/CWzBig3S78E); the script and graphics are our own.
+- Startup times from GitHub's move of the Copilot runtime to Rust, as reported by [InfoQ](https://infoq.com/news/2026/10/github-copilot-rust-migration).
+- Music: "Soft Pulse", which comes with ScreenForge.
