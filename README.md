@@ -1,6 +1,6 @@
-# ScreenForge examples
+# Bastet Studio examples
 
-Projects made in [ScreenForge](https://screenforge.studio) that you can download, open and change.
+Projects made in [Bastet Studio](https://bastet.studio) that you can download, open and change.
 
 ## Title dossier
 
@@ -10,9 +10,9 @@ A "system dossier" title card that crossfades into a screen recording.
 - Overlays that fill and crop their box, and layers placed in front of or behind each other.
 - The card's picture reused as the background of the recording, with a few decorations so the frame is not empty.
 
-**Download:** [title-dossier.zip](https://github.com/screenforgestudio/screenforge-examples/releases/download/title-dossier/title-dossier.zip). Unzip it and open `Title dossier.screenforge` in ScreenForge.
+**Download:** [title-dossier.zip](https://github.com/bastetstudio/bastet-examples/releases/download/title-dossier/title-dossier.zip). Unzip it and open `Title dossier.screenforge` in Bastet Studio.
 
-The image look and the new overlay options come in the next ScreenForge release. Older versions open the project, but show the statue without its stipple.
+The image look and the new overlay options need a recent version. Older ones open the project, but show the statue without its stipple.
 
 ### Credits
 
@@ -27,9 +27,9 @@ A narrated walkthrough of [t5m](https://tapetum.dev): run `t5m up`, pick and dow
 - The same globe turning in the corner behind the recording, hidden while the view is zoomed in.
 - Narration with boxed highlight captions, and a blur that follows a private line as the terminal scrolls.
 
-**Open it in ScreenForge:** download [t5m-terminal.zip](https://github.com/screenforgestudio/screenforge-examples/releases/download/t5m-terminal/t5m-terminal.zip), unzip it, and double-click `t5m terminal.screenforge`. The name and email are blurred into the recording, and footage the edit doesn't use is blacked out.
+**Open it in Bastet Studio:** download [t5m-terminal.zip](https://github.com/bastetstudio/bastet-examples/releases/download/t5m-terminal/t5m-terminal.zip), unzip it, and double-click `t5m terminal.screenforge`. The name and email are blurred into the recording, and footage the edit doesn't use is blacked out.
 
-**Watch:** [t5m-terminal.mp4](https://github.com/screenforgestudio/screenforge-examples/releases/download/t5m-terminal/t5m-terminal.mp4).
+**Watch:** [t5m-terminal.mp4](https://github.com/bastetstudio/bastet-examples/releases/download/t5m-terminal/t5m-terminal.mp4).
 
 ### Credits
 
@@ -38,18 +38,18 @@ A narrated walkthrough of [t5m](https://tapetum.dev): run `t5m up`, pick and dow
 
 ## Rust in 2027
 
-A 50 second vertical explainer made with Claude and ScreenForge, with no recording: four reasons to learn Rust, with every graphic timed to the narration.
+A 50 second vertical explainer made with Claude and Bastet Studio, with no recording: four reasons to learn Rust, with every graphic timed to the narration.
 
 - Claude wrote the script and drew the cards, code windows, bars and chapter tabs as SVG overlays.
 - Titles, overlays and highlight captions that follow the narration (Eric voice), over a dotted background.
 - Each scene's parts are separate clips: move, retime or delete them one by one.
 
-**Open it in ScreenForge:** download [rust-in-2027.zip](https://github.com/screenforgestudio/screenforge-examples/releases/download/rust-in-2027/rust-in-2027.zip), unzip it, and open `Rust in 2027.screenforge`.
+**Open it in Bastet Studio:** download [rust-in-2027.zip](https://github.com/bastetstudio/bastet-examples/releases/download/rust-in-2027/rust-in-2027.zip), unzip it, and open `Rust in 2027.screenforge`.
 
-**Watch:** [rust-in-2027.mp4](https://github.com/screenforgestudio/screenforge-examples/releases/download/rust-in-2027/rust-in-2027.mp4).
+**Watch:** [rust-in-2027.mp4](https://github.com/bastetstudio/bastet-examples/releases/download/rust-in-2027/rust-in-2027.mp4).
 
 ### Credits
 
 - Format inspired by [a YouTube Short by AgenticWorld11](https://www.youtube.com/shorts/CWzBig3S78E); the script and graphics are our own.
 - Startup times from GitHub's move of the Copilot runtime to Rust, as reported by [InfoQ](https://infoq.com/news/2026/10/github-copilot-rust-migration).
-- Music: "Soft Pulse", which comes with ScreenForge.
+- Music: "Soft Pulse", which comes with Bastet Studio.
